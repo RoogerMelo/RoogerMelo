@@ -1,6 +1,6 @@
 # Olá! Eu sou o Roger 👋
 
-🎓 Engenheiro de Controle e Automação, interessado em tecnologia, engenharia e desenvolvimento de soluções que conectam software, dados e processos industriais.
+🎓 Engenheiro de Controle e Automação, interessado em tecnologia, engenharia e desenvolvimento de soluções que conectam software, dados e processos.
 
 Tenho experiência com automação de processos, integração de sistemas, análise de dados e desenvolvimento de soluções envolvendo sistemas embarcados e IoT.
 
